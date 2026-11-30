@@ -634,6 +634,10 @@ export const he = {
     serverNotConfiguredHint:
       'יש להגדיר VAPID_PUBLIC_KEY, VAPID_PRIVATE_KEY ו-VAPID_SUBJECT בקובץ .env.prod בשרת ולהפעיל מחדש את הקונטיינר',
     subscribedDevices: 'מכשירים רשומים',
+    refresh: 'רענון האפליקציה',
+    refreshing: 'מרענן...',
+    updateAvailable: 'גרסה חדשה של האפליקציה זמינה',
+    updateNow: 'עדכן עכשיו',
   },
 
   // Personal area: own details + pre-shift reminder settings. Every role has

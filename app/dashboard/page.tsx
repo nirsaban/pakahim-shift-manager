@@ -71,6 +71,7 @@ import { IncidentStatusPill, IncidentRoutePill } from '../_components/ui/StatusP
 import { EmptyState } from '../_components/ui/EmptyState';
 import { Button } from '../_components/ui/Button';
 import { LogoutButton } from './_components/LogoutButton';
+import { RefreshAppButton } from '../_components/AppUpdate';
 import { ReportIncidentForm } from './_components/ReportIncidentForm';
 import { IncidentActions } from './_components/IncidentActions';
 import { CoverageDecisionActions } from './_components/CoverageDecisionActions';
@@ -131,6 +132,7 @@ export default async function DashboardPage({
               <Bell size={15} />
             </Button>
           </Link>
+          <RefreshAppButton />
           <LogoutButton />
         </div>
       </PageHeader>

@@ -27,6 +27,9 @@ const PUBLIC_PATHS = new Set([
   // The VAPID public key is public by definition; it is the identifier the
   // browser needs to build a subscription.
   '/api/push/vapid-public-key',
+  // An installed PWA sitting on the login screen still needs to learn that a
+  // newer release is live, and the build id reveals nothing.
+  '/api/version',
 ]);
 
 export async function proxy(request: NextRequest) {

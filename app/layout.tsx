@@ -2,6 +2,7 @@ import type { Metadata, Viewport } from "next";
 import { Heebo } from "next/font/google";
 import "./globals.css";
 import { ServiceWorkerRegistrar } from "./_components/ServiceWorkerRegistrar";
+import { UpdateBanner } from "./_components/AppUpdate";
 
 const heebo = Heebo({
   variable: "--font-heebo",
@@ -44,6 +45,7 @@ export default function RootLayout({
     <html lang="he" dir="rtl" className={`${heebo.variable} h-full antialiased`}>
       <body className="min-h-full flex flex-col">
         <ServiceWorkerRegistrar />
+        <UpdateBanner />
         {children}
       </body>
     </html>
