@@ -69,6 +69,8 @@ services:
     networks:
       - internal
       - miltech-association-net
+      # reaches the shared WhatsApp gateway (http://wa-gateway:3000) for OTPs
+      - wa-net
     healthcheck:
       test: ["CMD", "wget", "--no-verbose", "--tries=1", "--spider", "http://127.0.0.1:3000/login"]
       interval: 30s
@@ -79,6 +81,8 @@ services:
 networks:
   internal:
   miltech-association-net:
+    external: true
+  wa-net:
     external: true
     name: miltech-association-net
 
