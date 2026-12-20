@@ -82,9 +82,9 @@ networks:
   internal:
   miltech-association-net:
     external: true
+    name: miltech-association-net
   wa-net:
     external: true
-    name: miltech-association-net
 
 volumes:
   # Pinned to the exact physical volume names that already exist on the VPS
